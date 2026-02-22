@@ -1,0 +1,10 @@
+{
+  "Skull Creek": {
+    "karakterler": ["A","B","C","D","E","F","G","H"],
+    "oranlar": [22,18,15,12,10,9,8,6]
+  },
+  "Dark Valley": {
+    "karakterler": ["X","Y","Z","K","L","M","N","P"],
+    "oranlar": [25,20,14,11,9,8,7,6]
+  }
+}
